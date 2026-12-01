@@ -8,7 +8,7 @@ import {
 
 export class LoginDto {
   @ApiProperty({
-    example: 'john@example.com',
+    example: 'john@gmail.com',
   })
   @IsEmail()
   email: string;
